@@ -16,4 +16,9 @@ All together is running in Real-Time!
 
 [1. Draft on Youtube..](https://youtu.be/uNQ-2lvWuX8)
 
+[![Watch the video](http://img.youtube.com/vi/uNQ-2lvWuX8/maxresdefault.jpg )](https://www.youtube.com/watch?v=uNQ-2lvWuX8)
+
+
+
+
 This doc here will be build in parallel to the development of all this...it´s now 12.11.2018 ...08:16
