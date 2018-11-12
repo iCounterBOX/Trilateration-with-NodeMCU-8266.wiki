@@ -17,8 +17,7 @@ This is the MAC/RSSI in realtime currently produced by 3 DoubleNodes ( in the co
 
 preview on the ThreeJS collision Mechanic to get the Trilateration-Point:
 
-![grafik](https://user-images.githubusercontent.com/37293282/48116061-27140d80-e265-11e8-8e84-92e8a8b6dc33.png)
+[![Watch the video](http://img.youtube.com/vi/uNQ-2lvWuX8/maxresdefault.jpg )](https://www.youtube.com/watch?v=uNQ-2lvWuX8)
 
 
-
-This doc here will be build in parallel to the development of all this...it´s now 7.11.2018 ...08:16
+This doc here will be build in parallel to the development of all this...it´s now 12.11.2018 ...08:16
