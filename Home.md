@@ -21,3 +21,14 @@ preview on the ThreeJS collision Mechanic to get the Trilateration-Point:
 
 
 This doc here will be build in parallel to the development of all this...it´s now 12.11.2018 ...08:16
+
+Little DELAY due to this exciting 3 Week Makerthon with MERCK ( THON of the YEAR 2018 ? - I would say yes :-)  ).
+https://innovationcenter.merckgroup.com/news-events/all-news/detail/180-makerthon-review-from-zero-to-prototype-in-3-weeks/
+
+Nevertheless  - we made huge progress on TRILAT. We have a very stable Detection the meanwhile..Weekend comes and i will show where we are ASAP
+
+ 
+Regards
+
+![grafik](https://user-images.githubusercontent.com/37293282/50229222-19948c00-03aa-11e9-9ac5-ef58698c3e64.png)
+
